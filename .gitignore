@@ -1,0 +1,59 @@
+# Large data files (exclude from git)
+data/raw/
+data/reference_genome/
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sam
+*.bed
+*.gtf
+*.gff
+
+# Large results directories
+results/hisat2_alignment/
+results/multiqc*/
+results/fastqc*/
+results/counts/feature_counts*.txt
+results/counts/feature_counts*.txt.summary
+
+# Keep important processed data and analysis results
+!data/processed/
+!results/tables/
+!results/figures/
+!results/*.txt
+!results/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# R files (if using R integration)
+.Rhistory
+.RData
+.Ruserdata
+
+# Temporary files
+*.tmp
+*.temp

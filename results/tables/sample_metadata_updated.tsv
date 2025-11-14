@@ -1,0 +1,13 @@
+sample_id	genotype	tissue_type	group	included
+1799-JT-1	WT	Tumoroid	WT_Tumoroid	True
+1799-JT-2	WT	Tumoroid	WT_Tumoroid	True
+1799-JT-3	BCAR3-/-	Tumoroid	BCAR3KO_Tumoroid	True
+1799-JT-4	BCAR3-/-	Tumoroid	BCAR3KO_Tumoroid	True
+1799-JT-5	BCAR3-/-	Tumoroid	BCAR3KO_Tumoroid	True
+1799-JT-6	WT	Tumor	WT_Tumor	True
+1799-JT-7	WT	Tumor	WT_Tumor	True
+1799-JT-8	WT	Tumor	WT_Tumor	True
+1799-JT-10	BCAR3-/-	Tumor	BCAR3KO_Tumor	True
+1799-JT-11	BCAR3-/-	Tumor	BCAR3KO_Tumor	True
+1799-JT-12	BCAR3-/-	Tumor	BCAR3KO_Tumor	True
+1799-JT-13	BCAR3-/-	Tumor	BCAR3KO_Tumor	True

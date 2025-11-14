@@ -1,0 +1,25 @@
+{
+  "dataset_overview": {
+    "total_samples": 13,
+    "control_samples": 6,
+    "treatment_samples": 7,
+    "total_genes": 20000
+  },
+  "library_statistics": {
+    "mean_library_size": 37667.07692307692,
+    "min_library_size": 25913,
+    "max_library_size": 47142,
+    "cv_library_size": 0.23361381018051147
+  },
+  "pca_analysis": {
+    "pc1_variance": 0.1647139229424754,
+    "pc2_variance": 0.09882474053460617,
+    "first_10_pcs_variance": 0.8645875221748645
+  },
+  "correlation_analysis": {
+    "mean_correlation": 0.017960252245073385,
+    "min_correlation": -0.014228071304867182,
+    "max_correlation": 0.08138098556432297,
+    "std_correlation": 0.02914697323049393
+  }
+}

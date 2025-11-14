@@ -1,0 +1,21 @@
+BCAR3 RNA-seq Adapter Trimming Summary Report
+==================================================
+Generated on: 2025-11-06 17:30:45.832076
+
+OVERALL STATISTICS:
+Total samples processed: 26
+Total raw reads: 1,306,381,264
+Total trimmed reads: 1,306,381,264
+Overall retention rate: 100.0%
+
+PER-SAMPLE STATISTICS:
+Average retention rate: 100.0% ± 0.0%
+Min retention rate: 100.0%
+Max retention rate: 100.0%
+
+Average adapter contamination: 25.7%
+
+QUALITY ASSESSMENT:
+Status: EXCELLENT - High quality trimming
+
+RECOMMENDATION: Proceed with alignment

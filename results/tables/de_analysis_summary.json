@@ -1,0 +1,25 @@
+{
+  "analysis_parameters": {
+    "min_total_counts": 10,
+    "min_samples_expressed": 3,
+    "min_avg_expression": 1,
+    "log2fc_threshold": 1.0,
+    "significance_threshold": 0.05
+  },
+  "dataset_summary": {
+    "total_samples": 13,
+    "control_samples": 6,
+    "treatment_samples": 7,
+    "raw_genes": 20000,
+    "filtered_genes": 19449,
+    "tested_genes": 19449
+  },
+  "results_summary": {
+    "significant_genes": 0,
+    "upregulated_genes": 0,
+    "downregulated_genes": 0,
+    "max_upregulation": 6.319098020755212,
+    "max_downregulation": -6.793898847506831,
+    "min_pvalue": 0.05510907401448904
+  }
+}

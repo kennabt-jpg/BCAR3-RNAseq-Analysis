@@ -1,0 +1,36 @@
+# RNA-seq Analysis Dependencies
+# Core data science packages
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.9.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Statistical analysis
+statsmodels>=0.13.0
+scikit-learn>=1.1.0
+
+# Jupyter environment
+jupyter>=1.0.0
+jupyterlab>=3.4.0
+ipywidgets>=7.6.0
+
+# Bioinformatics packages
+biopython>=1.79
+pysam>=0.19.0
+
+# R integration for DESeq2/edgeR
+rpy2>=3.5.0
+
+# File I/O and utilities
+openpyxl>=3.0.0
+xlsxwriter>=3.0.0
+tqdm>=4.64.0
+
+# Quality control
+fastqc>=0.11.9
+
+# Optional: For advanced visualization
+bokeh>=2.4.0
+plotnine>=0.8.0
